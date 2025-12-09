@@ -1,2 +1,3 @@
 Welcome to the hello-world wiki!
-(this is a link)[https://nrk.neocities.org]
+
+[link to nrk](https://nrk.neocities.org)
